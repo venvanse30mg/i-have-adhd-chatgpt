@@ -1,0 +1,30 @@
+{
+  "interface": {
+    "capabilities": [
+      "Interactive"
+    ],
+    "category": "Productivity",
+    "defaultPrompt": "Activate the i-have-adhd skill in this conversation.",
+    "developerName": "venvanse30mg",
+    "displayName": "I Have ADHD",
+    "longDescription": "Unofficial ChatGPT adaptation of the original i-have-adhd skill by Ayoub Ghriss. Action-first responses, clear steps, visible progress and fewer tangents.",
+    "shortDescription": "Action-first responses"
+  },
+  "name": "i-have-adhd",
+  "version": "0.5.0",
+  "description": "Shape output for an ADHD reader: lead with the next action, number steps, suppress tangents, restate state, make wins visible.",
+  "author": {
+    "name": "Ayoub Ghriss",
+    "url": "https://github.com/ayghri"
+  },
+  "keywords": [
+    "adhd",
+    "output-style",
+    "productivity",
+    "skills"
+  ],
+  "homepage": "https://github.com/venvanse30mg/i-have-adhd-chatgpt",
+  "repository": "https://github.com/venvanse30mg/i-have-adhd-chatgpt",
+  "license": "MIT",
+  "skills": "./skills"
+}
