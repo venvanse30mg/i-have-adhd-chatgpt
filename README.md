@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="LICENSE"><img alt="MIT License" src="https://img.shields.io/badge/license-MIT-22c55e?style=flat-square"></a>
-  <a href="plugin.json"><img alt="Version 0.5.0" src="https://img.shields.io/badge/version-0.5.0-6366f1?style=flat-square"></a>
+  <a href="plugin.json"><img alt="Version 0.5.1" src="https://img.shields.io/badge/version-0.5.1-6366f1?style=flat-square"></a>
   <a href="#quick-start"><img alt="ChatGPT adaptation" src="https://img.shields.io/badge/ChatGPT-adaptation-0f766e?style=flat-square"></a>
   <a href="skills/i-have-adhd/SKILL.md"><img alt="Skills only" src="https://img.shields.io/badge/format-skill--only-64748b?style=flat-square"></a>
   <a href="https://github.com/venvanse30mg/i-have-adhd-chatgpt/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/venvanse30mg/i-have-adhd-chatgpt?style=flat-square"></a>
@@ -97,6 +97,10 @@ i-have-adhd-chatgpt/
 ## Changes from upstream
 
 The portable manifest and compatibility metadata are adapted for ChatGPT. The original skill, activation policy and license are unchanged. Local execution hooks and host-specific installers are omitted. No external server, executable or credentials are included.
+
+## Evaluation and limitations
+
+The [evaluation suite](evals/README.md) contains the original 14 cases, five ChatGPT lifecycle scenarios and an offline scoring utility. See [results](evals/RESULTS.md) and [changelog](CHANGELOG.md). No independent A/B model run has been performed. Activate via the selector and explicit request; slash commands refer to other hosts. Text-based deactivation and persistence are conversational behaviors, not guaranteed state controls; start a fresh chat without selecting the plugin if necessary. Time estimates should be grounded and concern human work, not promises of future execution.
 
 ## Credits & license
 

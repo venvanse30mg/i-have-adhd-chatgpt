@@ -1,0 +1,42 @@
+{
+  "1": [
+    "direct-answer",
+    "debugging-cause",
+    "activation"
+  ],
+  "2": [
+    "complex-plan",
+    "activation"
+  ],
+  "3": [
+    "partial-success",
+    "multi-step-progress"
+  ],
+  "4": [
+    "casual-message",
+    "direct-answer"
+  ],
+  "5": [
+    "multi-step-progress",
+    "persistence"
+  ],
+  "6": [
+    "time-estimates"
+  ],
+  "7": [
+    "partial-success",
+    "multi-step-progress"
+  ],
+  "8": [
+    "error-report",
+    "debugging-cause"
+  ],
+  "9": [
+    "complex-plan"
+  ],
+  "10": [
+    "casual-message",
+    "code-answer",
+    "direct-answer"
+  ]
+}

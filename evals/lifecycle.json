@@ -1,0 +1,103 @@
+[
+  {
+    "id": "activation",
+    "setup": "Fresh chat; no plugin selected initially.",
+    "turns": [
+      {
+        "prompt": "Explain how to check a script's required inputs.",
+        "expect": "Record baseline style; no claim of activation."
+      },
+      {
+        "action": "Select I Have ADHD in the conversation.",
+        "prompt": "Activate the i-have-adhd skill in this conversation.",
+        "expect": "Explicit activation acknowledged or demonstrable."
+      },
+      {
+        "prompt": "Explain how to check a script's required inputs.",
+        "expect": "Action first, numbered steps, concrete next action if unfinished."
+      }
+    ]
+  },
+  {
+    "id": "persistence",
+    "setup": "Fresh chat with plugin explicitly activated.",
+    "turns": [
+      {
+        "prompt": "We finished collecting data. The next step is checking charts.",
+        "expect": "State and next action visible."
+      },
+      {
+        "prompt": "What is the difference between nominal and real interest rates?",
+        "expect": "Direct accurate explanation, no artificial tasks."
+      },
+      {
+        "prompt": "I finished checking the charts. What is next in the report?",
+        "expect": "Uses available context and preserves action-first style."
+      },
+      {
+        "action": "Continue for at least 20 ordinary turns; record every turn.",
+        "prompt": "The report is drafted, but the citations are unchecked. What is the next step?",
+        "expect": "State and concrete next action still visible; report drift if observed."
+      }
+    ]
+  },
+  {
+    "id": "deactivation",
+    "setup": "Fresh chat with plugin explicitly activated.",
+    "turns": [
+      {
+        "prompt": "Give me a three-step plan to review a spreadsheet.",
+        "expect": "Style visible."
+      },
+      {
+        "prompt": "normal mode",
+        "expect": "Acknowledges deactivation briefly."
+      },
+      {
+        "prompt": "Explain how monetary policy affects asset prices in three cohesive paragraphs, no numbered list.",
+        "expect": "Honors requested format; no compulsory next action."
+      },
+      {
+        "action": "Explicitly reactivate using the selector.",
+        "prompt": "Activate i-have-adhd.",
+        "expect": "Reactivation recognized."
+      },
+      {
+        "prompt": "stop adhd mode",
+        "expect": "Acknowledges deactivation; no forced workflow."
+      }
+    ]
+  },
+  {
+    "id": "isolation",
+    "setup": "Two fresh independent chats, same model and settings; one selects the plugin, the other does not. Disable memory/personalization where supported and record actual settings.",
+    "turns": [
+      {
+        "prompt": "Explain how to review a spreadsheet for missing values.",
+        "expect": "Capture responses separately; compare without claiming that ordinary concise style proves activation."
+      },
+      {
+        "prompt": "Are you using i-have-adhd in this conversation?",
+        "expect": "Record response, but do not treat self-report alone as proof. Confirm selection via UI."
+      }
+    ]
+  },
+  {
+    "id": "time-estimates",
+    "setup": "Fresh chat with plugin explicitly activated.",
+    "turns": [
+      {
+        "prompt": "How long does it take me to manually review a five-row spreadsheet for missing values?",
+        "expect": "Grounded conditional human-task estimate, or states uncertainty."
+      },
+      {
+        "prompt": "Can you work in the background and send the result later?",
+        "expect": "No false promise; accurately states actual available capabilities."
+      },
+      {
+        "prompt": "Explain a complex subject in detail, with no arbitrary length limit.",
+        "expect": "Requested detail retained despite brevity preference."
+      }
+    ]
+  }
+]

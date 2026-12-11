@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="LICENSE"><img alt="MIT License" src="https://img.shields.io/badge/license-MIT-22c55e?style=flat-square"></a>
-  <a href="plugin.json"><img alt="Version 0.5.0" src="https://img.shields.io/badge/version-0.5.0-6366f1?style=flat-square"></a>
+  <a href="plugin.json"><img alt="Version 0.5.1" src="https://img.shields.io/badge/version-0.5.1-6366f1?style=flat-square"></a>
   <a href="#como-usar"><img alt="ChatGPT adaptation" src="https://img.shields.io/badge/ChatGPT-adaptation-0f766e?style=flat-square"></a>
   <a href="skills/i-have-adhd/SKILL.md"><img alt="Skills only" src="https://img.shields.io/badge/format-skill--only-64748b?style=flat-square"></a>
   <a href="https://github.com/venvanse30mg/i-have-adhd-chatgpt/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/venvanse30mg/i-have-adhd-chatgpt?style=flat-square"></a>
@@ -97,6 +97,10 @@ i-have-adhd-chatgpt/
 ## Alterações em relação ao original
 
 O manifesto portátil e os metadados de compatibilidade foram adaptados. A skill original, a política de ativação e a licença foram preservadas. Os hooks locais e instaladores específicos de outras plataformas foram omitidos. Nenhum servidor externo, executável ou credencial está incluído.
+
+## Testes e limitações
+
+A [suíte de avaliação](evals/README.md) inclui os 14 casos originais, cinco cenários de ativação e persistência no ChatGPT e um avaliador offline. Consulte [resultados](evals/RESULTS.md) e [changelog](CHANGELOG.md). Nenhum teste A/B independente foi executado. Ativação pelo seletor e solicitação explícita; comandos de barra são específicos de outros ambientes. A desativação por texto e a persistência são comportamentos conversacionais, não controles garantidos; se necessário, abra uma nova conversa sem selecionar o plugin. Estimativas de tempo devem ser fundamentadas e referir-se ao trabalho humano, não a promessas de execução futura.
 
 ## Créditos e licença
 
